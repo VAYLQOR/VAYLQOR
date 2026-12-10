@@ -18,5 +18,5 @@ Coming soon...
 
 ## Founders
 
-- Jesús Alejandro Gutiérrez
+- Alejandro Gutiérrez
 - Michelle Gutiérrez
